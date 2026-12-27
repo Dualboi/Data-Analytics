@@ -27,7 +27,7 @@ Random Forest,A - Unweighted,accuracy,0.8989130434782607,0.0024786422284763725
 Random Forest,A - Unweighted,precision,0.23389382547277285,0.05125213611979752
 Random Forest,A - Unweighted,recall,0.058536585365853655,0.011948730452600866
 Random Forest,A - Unweighted,f1,0.0935935349893993,0.01922410703617146
-Random Forest,A - Unweighted,roc_auc,0.7528625065486932,0.023199146064001527
+Random Forest,A - Unweighted,roc_auc,0.7528595960183946,0.023197605259056345
 Random Forest,A - Unweighted,average_precision,0.212367038182248,0.02210621143332154
 Random Forest,A - Balanced,accuracy,0.8189130434782609,0.007795835250887463
 Random Forest,A - Balanced,precision,0.1974849422466389,0.017341770845365125
@@ -39,7 +39,7 @@ Random Forest,B - Unweighted,accuracy,0.9041304347826087,0.002321103967832918
 Random Forest,B - Unweighted,precision,0.25147440794499615,0.08649931312101218
 Random Forest,B - Unweighted,recall,0.039024390243902446,0.014221833889866586
 Random Forest,B - Unweighted,f1,0.06728363579695978,0.02397320263385759
-Random Forest,B - Unweighted,roc_auc,0.7640636824029339,0.015167629318144351
+Random Forest,B - Unweighted,roc_auc,0.7640636824029337,0.015167629318144332
 Random Forest,B - Unweighted,average_precision,0.21903691037220824,0.00984517118266707
 Random Forest,B - Balanced,accuracy,0.8610869565217392,0.006086956521739138
 Random Forest,B - Balanced,precision,0.24454745201225894,0.02084728499763821
@@ -95,3 +95,51 @@ Embedding MLP,B - Balanced,recall,0.5414634146341464,0.052651300353470494
 Embedding MLP,B - Balanced,f1,0.29542687916752863,0.01920834821978731
 Embedding MLP,B - Balanced,roc_auc,0.7458117469002852,0.0207352675383172
 Embedding MLP,B - Balanced,average_precision,0.20498721877139175,0.011938177963116301
+MLP + Early Stopping,A - Unweighted,accuracy,0.9106521739130434,0.00043478260869562747
+MLP + Early Stopping,A - Unweighted,precision,0.08571428571428572,0.17142857142857143
+MLP + Early Stopping,A - Unweighted,recall,0.007317073170731707,0.014634146341463414
+MLP + Early Stopping,A - Unweighted,f1,0.01348314606741573,0.02696629213483146
+MLP + Early Stopping,A - Unweighted,roc_auc,0.8030953489725828,0.018357005551827645
+MLP + Early Stopping,A - Unweighted,average_precision,0.2871201848013753,0.02518680231197546
+MLP + Early Stopping,A - Balanced,accuracy,0.7558695652173913,0.016421319537409794
+MLP + Early Stopping,A - Balanced,precision,0.21047181468463144,0.014190946763715144
+MLP + Early Stopping,A - Balanced,recall,0.6414634146341462,0.13483195083985614
+MLP + Early Stopping,A - Balanced,f1,0.31566131712997014,0.03181148052868211
+MLP + Early Stopping,A - Balanced,roc_auc,0.7738008615169683,0.041543413205644704
+MLP + Early Stopping,A - Balanced,average_precision,0.25057997917193703,0.03604185789360209
+MLP + Early Stopping,B - Unweighted,accuracy,0.9113043478260868,0.0008695652173912993
+MLP + Early Stopping,B - Unweighted,precision,0.15,0.3
+MLP + Early Stopping,B - Unweighted,recall,0.007317073170731707,0.014634146341463414
+MLP + Early Stopping,B - Unweighted,f1,0.013953488372093023,0.027906976744186046
+MLP + Early Stopping,B - Unweighted,roc_auc,0.8027126142383143,0.017583544667853983
+MLP + Early Stopping,B - Unweighted,average_precision,0.28353560675007217,0.0298179716881014
+MLP + Early Stopping,B - Balanced,accuracy,0.8010869565217391,0.01601924645820915
+MLP + Early Stopping,B - Balanced,precision,0.221222115462632,0.011475262276855214
+MLP + Early Stopping,B - Balanced,recall,0.4902439024390244,0.08356995950737471
+MLP + Early Stopping,B - Balanced,f1,0.3034310724723769,0.023390692695509956
+MLP + Early Stopping,B - Balanced,roc_auc,0.7570347517317656,0.035720750354563624
+MLP + Early Stopping,B - Balanced,average_precision,0.24916917468509178,0.04207737131497321
+Embedding MLP + Early Stopping,A - Unweighted,accuracy,0.9110869565217392,0.00043478260869567187
+Embedding MLP + Early Stopping,A - Unweighted,precision,0.2333333333333333,0.2905932629027116
+Embedding MLP + Early Stopping,A - Unweighted,recall,0.007317073170731709,0.009756097560975611
+Embedding MLP + Early Stopping,A - Unweighted,f1,0.014173669467787114,0.018851852774187453
+Embedding MLP + Early Stopping,A - Unweighted,roc_auc,0.8032758018510971,0.021417820227724843
+Embedding MLP + Early Stopping,A - Unweighted,average_precision,0.2820042332402417,0.028057338279398904
+Embedding MLP + Early Stopping,A - Balanced,accuracy,0.7006521739130436,0.033102064767495325
+Embedding MLP + Early Stopping,A - Balanced,precision,0.20120978991908123,0.024810396643274543
+Embedding MLP + Early Stopping,A - Balanced,recall,0.7829268292682927,0.05310131965140792
+Embedding MLP + Early Stopping,A - Balanced,f1,0.3198082440054022,0.03509301987936448
+Embedding MLP + Early Stopping,A - Balanced,roc_auc,0.7986044007218115,0.021210807011293388
+Embedding MLP + Early Stopping,A - Balanced,average_precision,0.25918735147430727,0.03337829429784023
+Embedding MLP + Early Stopping,B - Unweighted,accuracy,0.9108695652173913,0.0
+Embedding MLP + Early Stopping,B - Unweighted,precision,0.0,0.0
+Embedding MLP + Early Stopping,B - Unweighted,recall,0.0,0.0
+Embedding MLP + Early Stopping,B - Unweighted,f1,0.0,0.0
+Embedding MLP + Early Stopping,B - Unweighted,roc_auc,0.8059141975667968,0.014414427823364084
+Embedding MLP + Early Stopping,B - Unweighted,average_precision,0.27961683896233075,0.018540606325873538
+Embedding MLP + Early Stopping,B - Balanced,accuracy,0.711304347826087,0.03521202320869827
+Embedding MLP + Early Stopping,B - Balanced,precision,0.2073905610325884,0.011522067063105266
+Embedding MLP + Early Stopping,B - Balanced,recall,0.7829268292682927,0.0729264214035417
+Embedding MLP + Early Stopping,B - Balanced,f1,0.3266680941132014,0.007170837580452234
+Embedding MLP + Early Stopping,B - Balanced,roc_auc,0.8065283194598056,0.01762377011333804
+Embedding MLP + Early Stopping,B - Balanced,average_precision,0.2590386683940041,0.011586112548238412
