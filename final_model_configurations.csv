@@ -1,0 +1,5 @@
+Model,Feature Set,Class Weighting,Early Stopping,Hyperparameters,Threshold
+Logistic Regression,B,Unweighted,False,Default,0.15238755372457985
+Random Forest,B,Unweighted,False,"max_depth=10, min_samples_leaf=10",0.1635131000875801
+Refined MLP,A,Unweighted,True,"Dense 32/16, patience=5",0.1458575427532196
+Refined Embedding MLP,A,Unweighted,True,"Embedding + Dense 32/16, patience=5",0.16580282151699066
