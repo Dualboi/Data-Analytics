@@ -1,0 +1,5 @@
+Model,True Negatives,False Positives,False Negatives,True Positives
+Logistic Regression,866,183,42,60
+Random Forest,882,167,46,56
+Refined MLP,875,174,37,65
+Refined Embedding MLP,924,125,50,52
